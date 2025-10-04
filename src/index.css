@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* Global app styles */
+@layer base {
+  html, body, #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-white text-gray-900 antialiased; /* simplified light theme */
+  }
+  html.dark { color-scheme: dark; }
+}
+
+@layer components {
+  .container-app {
+    @apply max-w-3xl mx-auto p-4 sm:p-6;
+  }
+  .panel {
+    @apply bg-white rounded-xl shadow-sm border border-gray-200;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-3 py-2 text-sm font-medium transition-colors;
+  }
+  .btn-primary {
+    @apply bg-blue-600 text-white hover:bg-blue-700;
+  }
+  .btn-secondary {
+    @apply bg-gray-100 text-gray-800 hover:bg-gray-200;
+  }
+  .btn-danger {
+    @apply bg-red-600 text-white hover:bg-red-700;
+  }
+  .input {
+    @apply w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500;
+  }
+  .status-chip {
+    @apply inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-xs font-medium;
+  }
+}
